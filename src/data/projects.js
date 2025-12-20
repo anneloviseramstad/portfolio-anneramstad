@@ -9,7 +9,8 @@ export const projects = [
     image: polkadotImg,
     caption: "Homepage of the Polkadot eCommerce store",
     liveUrl: "https://polkadotshop.netlify.app/",
-    githubUrl: "https://github.com/username/polkadot",
+    githubUrl:
+      "https://github.com/anneloviseramstad/polkadot/blob/main/README.md",
     content: `
 Polkadot is a fully responsive eCommerce front-end application built with Vue 3
 as part of a JavaScript framework assignment. The goal of the project was to apply

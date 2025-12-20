@@ -7,7 +7,7 @@ import { RouterLink } from "vue-router";
 <template>
   <section class="bg-bg-dark">
     <div
-      class="container mx-auto px-6 md:px-16 grid grid-cols-1 md:grid-cols-12 gap-8 items-center pt-20"
+      class="container mx-auto px-6 md:px-16 grid grid-cols-1 md:grid-cols-12 gap-8 items-center pt-20 pb-12 md:pb-0"
     >
       <div class="col-span-4 flex justify-start">
         <img

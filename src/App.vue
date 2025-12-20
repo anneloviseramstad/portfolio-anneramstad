@@ -6,8 +6,8 @@ import { RouterView, RouterLink } from "vue-router";
   <div class="flex flex-col min-h-screen bg-bg-dark text-text-main">
     <header class="bg-bg-dark shadow-sm sticky top-0 z-50">
       <div class="container flex justify-between items-center py-4">
-        <RouterLink to="/" class="text-2xl font-bold text-text-main">
-          Anne Lovise Ramstad
+        <RouterLink to="/" class="sm:text-2xl font-bold text-text-main">
+          Anne Ramstad
         </RouterLink>
 
         <nav class="flex gap-6 text-text-muted text-sm md:text-base">
