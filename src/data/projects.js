@@ -1,4 +1,4 @@
-import polkadotImg from "@/assets/polkadot.png";
+import polkadotImg from "@/assets/polkadot.PNG";
 import socialsphereImg from "@/assets/socialsphere.PNG";
 import nextbidImg from "@/assets/nextbid.PNG";
 
@@ -29,7 +29,7 @@ complete shopping flow, from browsing products to checkout success.
     caption: "Authentication interface of the Socialsphere app",
     liveUrl: "https://socialsphere-app.netlify.app/",
     githubUrl:
-      "https://github.com/anneloviseramstad/socialsphere/blob/main/README.md",
+      "https://github.com/anneloviseramstad/css-frameworks/blob/css-frameworks/README.md",
     content: `
 SocialSphere is a responsive front-end social media application built as part of
 a CSS frameworks assignment. The goal of the project was to apply Tailwind CSS to create a structured, responsive, and scalable user interface.
